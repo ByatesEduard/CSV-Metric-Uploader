@@ -1,38 +1,81 @@
-.App {
-  text-align: center;
+body {
+  background: #121212;
+  color: #90ee90;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+input[type="file"] {
+  background: #232323;
+  color: #90ee90;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 8px;
+  margin-bottom: 12px;
+  transition: border 0.2s;
+}
+input[type="file"]:hover, input[type="file"]:focus {
+  border: 1.5px solid #90ee90;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+select {
+  background: #232323;
+  color: #90ee90;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 6px 8px;
+  transition: border 0.2s;
+}
+select:hover, select:focus {
+  border: 1px solid #90ee90;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+input[type="text"] {
+  background: #232323;
+  color: #90ee90;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 8px 12px;
+  transition: border 0.2s;
+}
+input[type="text"]:hover, input[type="text"]:focus {
+  border: 1px solid #90ee90;
 }
 
-.App-link {
-  color: #61dafb;
+input[type="checkbox"] {
+  accent-color: #90ee90;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button {
+  background: #333;
+  color: #90ee90;
+  border: 1px solid #555;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+button:hover {
+  background: #444;
+  border-color: #90ee90;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #181818;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+h1 {
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
 }
